@@ -1,0 +1,16 @@
+{
+  "name": "prompt-hasher",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stable sha256 digests for prompt bodies after configurable normalization.",
+  "type": "module",
+  "bin": {
+    "phash": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  },
+  "author": "Gavin Reed",
+  "license": "MIT"
+}
